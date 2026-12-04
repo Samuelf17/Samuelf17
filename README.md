@@ -1,24 +1,23 @@
-# 👋 Olá! Eu sou o Samuel
+# Opa! Eu sou o Samuel 👋
 
-Sou estudante de **Engenharia de Computação**, interessado em desenvolvimento de software e em explorar diferentes tecnologias e maneiras de resolver problemas através da programação.
+Sou estudante de Engenharia de Computação e gosto de explorar diferentes áreas da programação, desenvolver projetos e aprender coisas novas pelo caminho.
 
 ### 💻 Tecnologias
 
-- **Linguagens:** Python, Java, C e JavaScript.
-- **Outros:** Git, GitHub e Qt.
+- Python
+- Java
+- C
+- JavaScript
+- GDScript
 
 ### 🚀 Alguns projetos
 
-- **[AudioTag](https://github.com/Samuelf17/AudioTag):** Aplicação em Python para edição de metadados de arquivos de áudio.
-- **[Sistema de Biblioteca](https://github.com/Samuelf17/Sistema-de-biblioteca):** Sistema de gerenciamento de biblioteca desenvolvido em C.
-- **[Simulador de Investimentos](https://github.com/Samuelf17/Simulador-de-investimentos):** Simulador de investimentos em renda fixa utilizando JavaScript.
+- 🎮 **GabiTech:** projeto desenvolvido com GDScript.
+- 📚 **Book Organizer:** projeto desenvolvido em Java.
+- 🎵 **[AudioTag](https://github.com/Samuelf17/AudioTag):** ferramenta em Python para edição de metadados de arquivos de áudio.
+- 🧮 **MathRunner:** projeto de extensão voltado ao desenvolvimento de jogos educativos para o ensino de matemática.
 
-Também já participei de projetos de desenvolvimento, como o **MathRunner**, uma engine de jogos educativos voltada ao ensino de matemática.
+### 🎲 Além da programação
 
-### 🌱 Um pouco mais sobre mim
+Gosto de jogos, especialmente RPGs, animes e livros de fantasia e ficção científica.
 
-Além da programação, gosto de animes, jogos de RPG e livros de fantasia e ficção científica.
-
-### 🔗 Onde me encontrar
-
-[LinkedIn](https://www.linkedin.com/in/samuel-lopes-1a0552206/)
