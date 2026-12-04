@@ -13,7 +13,7 @@ Sou estudante de **Engenharia de Computação**, interessado em desenvolvimento 
 - **[Sistema de Biblioteca](https://github.com/Samuelf17/Sistema-de-biblioteca):** Sistema de gerenciamento de biblioteca desenvolvido em C.
 - **[Simulador de Investimentos](https://github.com/Samuelf17/Simulador-de-investimentos):** Simulador de investimentos em renda fixa utilizando JavaScript.
 
-Também participo de projetos de desenvolvimento, como o **MathRunner**, uma engine de jogos educativos voltada ao ensino de matemática.
+Também já participei de projetos de desenvolvimento, como o **MathRunner**, uma engine de jogos educativos voltada ao ensino de matemática.
 
 ### 🌱 Um pouco mais sobre mim
 
